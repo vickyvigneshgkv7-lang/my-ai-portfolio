@@ -4,7 +4,7 @@
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
+Explain Photosynthesis
 ```
 
 ## Improved prompt (after)
