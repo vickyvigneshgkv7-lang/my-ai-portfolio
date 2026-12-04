@@ -1,19 +1,26 @@
-# Prompt 01: <structure of a prompt>
+# Prompt 01: <Constraints>
 
-**Task:** Text generation
+**Task:** Text Summarization
 
 ## Weak prompt (before)
 ```
-Explain Photosynthesis
+Explain the Transformer architecture in deep learning by taking me on a journey through how an AI understands and processes a sentence. Start with a simple sentence and show how it is broken into tokens, converted into embeddings, and processed using positional encoding and multi-head self-attention. Explain how each component contributes to understanding relationships between words. Also explain why Transformers are faster to train than traditional recurrent neural networks (RNNs), how causal masking works, and how this architecture became the foundation of modern large language models such as GPT. Use relatable analogies, simple examples, and clear step-by-step explanations. Avoid overly complicated mathematical language while maintaining technical accuracy. End with a real-world application and a short knowledge check.
 ```
 
 ## Improved prompt (after)
 ```
-You're a biology teacher
-Explain photosynthesis to a class 8 student
-The student is having examination
-Respond in 5 bullet points, under 100 words, with one real life example
-Easy English, suitable for school exams, with diagrams and examples.
+Summarize the text below
+- Transformers help AI understand text, images, and audio by breaking information into smaller parts.
+- They look at how different parts relate to each other and understand their order.
+- They are faster to train than older systems and are widely used in modern AI tools like GPT.
+
+CONSTRAINTS:
+-MAX 60 words
+-Exactly 3 Bullet points
+-No technical words
+-Do not add any new words that are not in the context
+
+
 ```
 
 ## Scores (1 to 5)
