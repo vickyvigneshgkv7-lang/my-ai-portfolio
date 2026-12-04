@@ -9,11 +9,11 @@ Explain Photosynthesis
 
 ## Improved prompt (after)
 ```
-ROLE:You're a biology teacher
-TASK:Explain photosynthesis to a class 8 student
-CONTEXT:The student is having examination
-INSTRUCTIONS / CONSTRAINTS:Respond in 5 bullet points, under 100 words, with one real life example
-FORMAT / AUDIENCE / TONE:asy English, suitable for school exams, with diagrams and examples.
+You're a biology teacher
+Explain photosynthesis to a class 8 student
+The student is having examination
+Respond in 5 bullet points, under 100 words, with one real life example
+Easy English, suitable for school exams, with diagrams and examples.
 ```
 
 ## Scores (1 to 5)
@@ -29,10 +29,10 @@ FORMAT / AUDIENCE / TONE:asy English, suitable for school exams, with diagrams a
 | Copilot | after |  |  |  |  |
 
 ## Failure observed
-
+ The initial explanation was informative but included too much detail, multiple images, and an interactive quiz, which may have made the answer longer than necessary.
 ## Change made
-
+The explanation was reorganized into simple sections with definitions, requirements, steps, a chemical equation, importance, and a knowledge test.
 ## Result after change
-Improved / No change / Worse
+Improved
 
 ## Honest conclusion
