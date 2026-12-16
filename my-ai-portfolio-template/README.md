@@ -1,15 +1,15 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** VIGNESH GK
 **Course:** Generative AI 
-**Batch / Year:** 
+**Batch / Year:** BTech BioTech 2026-28
 
 ## About me
-Write 2 to 3 lines about yourself.
+Aspiring Researcher
 
 ## Skills I learned
-- 
-- 
+- Data Visualization
+- Generative AI Integration
 
 ## My work
 | Day | Folder | What is inside |
