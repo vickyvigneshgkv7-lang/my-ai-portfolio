@@ -1,3 +1,6 @@
+
+# project link
+https://my-ai-portfolio-qbr2jdgsrau7dphgtwzhpj.streamlit.app/
 # Social Engagement Studio
 
 A Streamlit application for exploring social post engagement and generating new caption ideas through the Groq API. All engagement calculations, aggregates, best-day/hour selection, and caption-pattern counts are computed locally with pandas; the LLM is used only to draft ideas.
